@@ -1,0 +1,732 @@
+
+/* =====================================
+   STYLE GENERAL
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px 6%;
+    background-color: #f2faf8;
+    font-family: Arial, sans-serif;
+}
+
+.retour {
+    position: fixed;
+    top: 250px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    border-radius: 100%;
+    box-shadow: 0 5px 25px #048e7755;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.haut{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    border-radius: 100%;
+    box-shadow: 0 5px 25px #048e7755;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 6%;
+    box-shadow: 0 2px 10px #65b8aa;
+    border-radius: 50px;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    border-radius: 100px 20px;
+    border: 3px solid #65b8aa;
+    object-fit: cover;
+}
+
+.logo h2 {
+    color: #65b8aa;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #171438;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+/* LIEN ACTIF */
+
+nav a.active {
+    background-color: #65b8aa;
+    color: white;
+    border-radius: 50px 10px;
+    transform: translateY(5px);
+    box-shadow: 0 5px 20px #2f6860;
+}
+
+/* SURVOL */
+
+nav a:hover {
+    background-color: #65b8aa;
+    color: white;
+    border-radius: 50px 10px;
+    transform: translateY(5px);
+    box-shadow: 0 5px 20px #2f6860;
+}
+
+
+/* =====================================
+   PAGE ACCUEIL
+===================================== */
+
+.accueil {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 75vh;
+    gap: 40px;
+    padding: 1px 20px;
+}
+
+/* PRESENTATION */
+
+.presentation {
+    width: 55%;
+}
+
+.presentation h3 {
+    color: #65b8aa;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.presentation h1 {
+    color: #65b8aa;
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.presentation h2 {
+    color: #171438;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.presentation p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+/* RESEAUX SOCIAUX */
+
+.contact {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact img {
+    width: 30px;
+    height: 30px;
+}
+
+.contact a {
+    background-color: #adf5e9;
+    padding: 5px 10px;
+    border-radius: 50px;
+    box-shadow: 0 5px 20px #057969;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background-color: #65b8aa;
+    transform: translateY(5px);
+    box-shadow: 0 5px 20px #2f6860;
+}
+
+/* IMAGE PROFIL */
+
+.profil {
+    width: 40%;
+    text-align: center;
+}
+
+.profil img {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50px 15px;
+    border: 5px solid #65b8aa;
+    box-shadow: 0 5px 20px rgba(101, 184, 170, 0.3);
+}
+
+
+/* =====================================
+   PAGE PARCOURS
+===================================== */
+
+.parcours {
+    padding: 40px 6%;
+    min-height: 75vh;
+}
+
+/* TITRE */
+
+.titre-parcours {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titre-parcours h1 {
+    color: #65b8aa;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.titre-parcours p {
+    color: #555;
+    font-size: 19px;
+}
+
+/* DIPLOMES */
+
+.diplomes {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.diplome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #b9e4dd;
+    border-radius: 30px 10px;
+    box-shadow: 0 5px 15px #65b8aa55;
+    transition: 0.3s;
+}
+
+/* DATE */
+
+.date {
+    background-color: #d9f3ee;
+    color: #278f80;
+    padding: 12px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* INFORMATIONS */
+
+.information {
+    flex: 1;
+}
+
+.information h2 {
+    color: #171438;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.information p {
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.mention {
+    color: #278f80 !important;
+    font-weight: bold;
+}
+
+/* IMAGES */
+
+.image-diplome img {
+    width: 170px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #b9e4dd;
+    border-radius: 15px;
+}
+
+/* SURVOL */
+
+.diplome:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #65b8aa88;
+}
+
+
+/* =====================================
+   PAGE QUIZ
+===================================== */
+
+/* CONTENEUR PRINCIPAL */
+
+.quiz-container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 25px 10px;
+    border: 2px solid #b9e4dd;
+    box-shadow: 0 5px 20px #65b8aa55;
+}
+
+/* TITRE DU QUIZ */
+
+.quiz-container h2 {
+    color: #65b8aa;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.quiz-container > p {
+    text-align: center;
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* CARTES DES QUESTIONS */
+
+.question {
+    background-color: #f2faf8;
+    border-left: 5px solid #65b8aa;
+    border-radius: 15px 8px;
+    padding: 22px;
+    margin: 25px 0;
+    transition: 0.3s;
+}
+
+.question:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #65b8aa44;
+}
+
+/* TEXTE DES QUESTIONS */
+
+.question h3 {
+    color: #171438;
+    font-size: 18px;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+/* REPONSES */
+
+.question label {
+    display: block;
+    padding: 13px 15px;
+    margin: 10px 0;
+    background-color: white;
+    border: 2px solid #dceeee;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #444;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* SURVOL DES REPONSES */
+
+.question label:hover {
+    background-color: #e2f7f6;
+    border-color: #65b8aa;
+    transform: translateX(4px);
+}
+
+/* BOUTONS RADIO */
+
+.question input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #65b8aa;
+    cursor: pointer;
+}
+
+/* =====================================
+   CORRECTION DES REPONSES
+===================================== */
+
+/* BONNE REPONSE : VERT */
+
+.question label.correct {
+    background-color: #d4edda;
+    border: 2px solid #28a745;
+    color: #155724;
+    font-weight: bold;
+}
+
+/* MAUVAISE REPONSE CHOISIE : ROUGE */
+
+.question label.incorrect {
+    background-color: #f8d7da;
+    border: 2px solid #dc3545;
+    color: #721c24;
+    font-weight: bold;
+}
+
+/* REPONSES DESACTIVEES APRES VALIDATION */
+
+.question label.disabled {
+    cursor: not-allowed;
+    opacity: 0.9;
+}
+
+/* =====================================
+   BOUTONS DU QUIZ
+===================================== */
+
+#quiz-form button {
+    padding: 14px 25px;
+    margin: 15px 8px 0 0;
+    border: none;
+    border-radius: 50px 10px;
+    background-color: #65b8aa;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px #65b8aa55;
+}
+
+/* SURVOL BOUTON */
+
+#quiz-form button:hover {
+    background-color: #2f8f82;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #2f6860;
+}
+
+/* BOUTON RECOMMENCER */
+
+#quiz-form button[type="reset"] {
+    background-color: #647878;
+}
+
+#quiz-form button[type="reset"]:hover {
+    background-color: #455858;
+}
+
+/* =====================================
+   RESULTAT DU QUIZ
+===================================== */
+
+#resultat {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    background-color: #e2f7f2;
+    border: 2px solid #65b8aa;
+    border-radius: 20px 10px;
+    color: #176b68;
+    font-size: 18px;
+}
+
+#resultat h2 {
+    color: #278f80;
+    font-size: 26px;
+}
+
+#resultat p {
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #65b8aa;
+}
+
+
+/* =====================================
+   RESPONSIVE : TABLETTES ET MOBILES
+===================================== */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px 4%;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        border-radius: 25px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    .accueil {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 10px;
+    }
+
+    .presentation,
+    .profil {
+        width: 100%;
+    }
+
+    .presentation h1 {
+        font-size: 38px;
+    }
+
+    .contact {
+        justify-content: center;
+    }
+
+    .diplome {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .date {
+        white-space: normal;
+    }
+
+    .titre-parcours h1 {
+        font-size: 28px;
+    }
+
+    .quiz-container {
+        padding: 20px;
+        margin: 25px auto;
+    }
+
+    .question {
+        padding: 15px;
+    }
+
+    .question h3 {
+        font-size: 16px;
+    }
+
+    #quiz-form button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+/* PETITS ECRANS */
+
+@media (max-width: 480px) {
+
+    .logo h2 {
+        font-size: 20px;
+    }
+
+    .presentation h1 {
+        font-size: 32px;
+    }
+
+    .quiz-container h2 {
+        font-size: 23px;
+    }
+
+    .question label {
+        font-size: 14px;
+        padding: 11px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   PAGE COMPETENCES
+===================================== */
+
+.competences-page {
+    padding: 40px 3%;
+}
+
+/* TITRE */
+
+.titre-competences {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titre-competences h1 {
+    color: #65b8aa;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.titre-competences p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* TABLEAU */
+
+.table-competences {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #65b8aa55;
+}
+
+/* EN-TETE */
+
+.table-competences thead {
+    background-color: #65b8aa;
+    color: white;
+}
+
+.table-competences th {
+    padding: 20px;
+    font-size: 17px;
+    text-align: center;
+}
+
+/* CELLULES */
+
+.table-competences td {
+    padding: 22px 18px;
+    text-align: center;
+    color: #444;
+    border-bottom: 1px solid #dceeee;
+    line-height: 1.7;
+}
+
+/* PREMIERE COLONNE */
+
+.table-competences td:first-child {
+    color: #171438;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ALTERNANCE DES COULEURS */
+
+.table-competences tbody tr:nth-child(even) {
+    background-color: #f2faf8;
+}
+
+/* SURVOL DES LIGNES */
+
+.table-competences tbody tr:hover {
+    background-color: #e2f7f2;
+    transition: 0.3s;
+}
+
+/* TECHNOLOGIES */
+
+.technologie {
+    display: inline-block;
+    background-color: #d9f3ee;
+    color: #278f80;
+    padding: 7px 13px;
+    margin: 4px;
+    border-radius: 20px 8px;
+    font-weight: bold;
+    font-size: 14px;
+    border: 1px solid #b9e4dd;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #65b8aa;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .competences-page {
+        padding: 25px 0;
+        overflow-x: auto;
+    }
+
+    .titre-competences h1 {
+        font-size: 28px;
+    }
+
+    .table-competences {
+        min-width: 650px;
+    }
+
+    .table-competences th,
+    .table-competences td {
+        padding: 12px;
+        font-size: 14px;
+    }
+}

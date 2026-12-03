@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="quiz.js" defer></script>
+    <link rel="icon" type="image/png" href="image/portfolio.png">
+</head>
+
+<body>
+
+
+    <header>
+        <div class="logo">
+            <img src="image/profil.jpeg" alt="Logo de Nour">
+            <div>
+                <h2>TOUIL Nourhen</h2>
+            </div>
+        </div>
+
+        <nav>
+            <a href="index.html" >Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competance.html">Compétences</a>
+            <a href="quiz.html" class="active">Quiz</a>
+            
+             
+        </nav>
+    </header>
+<img src="image/retour.png" alt="Retour" class="retour" onclick="window.location.href='index.html'">
+    <main class="quiz-container">
+
+        <h2>Testez vos connaissances !</h2>
+        <p>Répondez aux 10 questions suivantes.</p>
+        <p><strong>Chaque bonne réponse vaut 2 points.</strong></p>
+
+        <form id="quiz-form">
+
+            <div class="question">
+                <h3>1. Quel langage permet de structurer le contenu d'une page web ?</h3>
+                <label><input type="radio" name="q1" value="0"> CSS</label>
+                <label><input type="radio" name="q1" value="1"> HTML</label>
+                <label><input type="radio" name="q1" value="2"> JavaScript</label>
+                <label><input type="radio" name="q1" value="3"> Python</label>
+            </div>
+
+            <div class="question">
+                <h3>2. Quel symbole permet de sélectionner une classe en CSS ?</h3>
+                <label><input type="radio" name="q2" value="0"> #</label>
+                <label><input type="radio" name="q2" value="1"> .</label>
+                <label><input type="radio" name="q2" value="2"> *</label>
+                <label><input type="radio" name="q2" value="3"> @</label>
+            </div>
+
+            <div class="question">
+                <h3>3. Quel mot-clé permet de déclarer une variable modifiable en JavaScript ?</h3>
+                <label><input type="radio" name="q3" value="0"> const</label>
+                <label><input type="radio" name="q3" value="1"> let</label>
+                <label><input type="radio" name="q3" value="2"> static</label>
+                <label><input type="radio" name="q3" value="3"> class</label>
+            </div>
+
+            <div class="question">
+                <h3>4. Quel opérateur compare deux valeurs sans conversion de type ?</h3>
+                <label><input type="radio" name="q4" value="0"> =</label>
+                <label><input type="radio" name="q4" value="1"> ==</label>
+                <label><input type="radio" name="q4" value="2"> ===</label>
+                <label><input type="radio" name="q4" value="3"> !=</label>
+            </div>
+
+            <div class="question">
+                <h3>5. Quelle méthode permet de sélectionner un élément HTML par son ID ?</h3>
+                <label><input type="radio" name="q5" value="0"> getElementById()</label>
+                <label><input type="radio" name="q5" value="1"> getElementsByClassName()</label>
+                <label><input type="radio" name="q5" value="2"> createElement()</label>
+                <label><input type="radio" name="q5" value="3"> write()</label>
+            </div>
+
+            <div class="question">
+                <h3>6. Quelle méthode permet de détecter un clic sur un bouton ?</h3>
+                <label><input type="radio" name="q6" value="0"> innerHTML</label>
+                <label><input type="radio" name="q6" value="1"> addEventListener()</label>
+                <label><input type="radio" name="q6" value="2"> querySelectorAll()</label>
+                <label><input type="radio" name="q6" value="3"> getAttribute()</label>
+            </div>
+
+            <div class="question">
+                <h3>7. Quelle méthode transforme une chaîne JSON en objet JavaScript ?</h3>
+                <label><input type="radio" name="q7" value="0"> JSON.stringify()</label>
+                <label><input type="radio" name="q7" value="1"> JSON.parse()</label>
+                <label><input type="radio" name="q7" value="2"> JSON.convert()</label>
+                <label><input type="radio" name="q7" value="3"> JSON.object()</label>
+            </div>
+
+            <div class="question">
+                <h3>8. Quelle méthode empêche le rechargement automatique d'un formulaire ?</h3>
+                <label><input type="radio" name="q8" value="0"> stopPage()</label>
+                <label><input type="radio" name="q8" value="1"> preventDefault()</label>
+                <label><input type="radio" name="q8" value="2"> reload()</label>
+                <label><input type="radio" name="q8" value="3"> removeEventListener()</label>
+            </div>
+
+            <div class="question">
+                <h3>9. Quel protocole sécurise la communication entre le navigateur et le serveur ?</h3>
+                <label><input type="radio" name="q9" value="0"> HTTP</label>
+                <label><input type="radio" name="q9" value="1"> FTP</label>
+                <label><input type="radio" name="q9" value="2"> HTTPS</label>
+                <label><input type="radio" name="q9" value="3"> HTML</label>
+            </div>
+
+            <div class="question">
+                <h3>10. Quelle propriété permet d'afficher du texte sans interpréter le HTML saisi par l'utilisateur ?
+                </h3>
+                <label><input type="radio" name="q10" value="0"> innerHTML</label>
+                <label><input type="radio" name="q10" value="1"> CSS</label>
+                <label><input type="radio" name="q10" value="2"> textContent</label>
+                <label><input type="radio" name="q10" value="3"> style</label>
+            </div>
+
+            <button type="submit">Valider mes réponses</button>
+            <button type="reset">Recommencer</button>
+
+        </form>
+
+        <div id="resultat"></div>
+
+    </main>
+<img src="image/haut.png" alt="haut" class="haut" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">
+</body>
+
+</html>

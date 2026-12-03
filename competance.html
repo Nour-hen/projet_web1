@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/portfolio.png">
+</head>
+
+<body>
+
+
+    <header>
+        <div class="logo">
+            <img src="image/profil.jpeg" alt="Logo de Nour">
+            <div>
+                <h2>TOUIL Nourhen</h2>
+            </div>
+        </div>
+
+        <nav>
+            <a href="index.html" >Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competance.html" class="active">Compétences</a>
+            <a href="quiz.html">Quiz</a>
+            
+            
+        </nav>
+    </header>
+    <img src="image/retour.png" alt="Retour" class="retour" onclick="window.location.href='index.html'">
+      <main class="competences-page">
+
+        <div class="titre-competences">
+            <h1>Mes compétences informatiques</h1>
+            
+        </div>
+
+        <table class="table-competences">
+
+            <thead>
+                <tr>
+                    <th>Catégorie</th>
+                    <th>Technologies et outils</th>
+                    
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <!-- DEVELOPPEMENT WEB -->
+                <tr>
+                    <td>Développement Web</td>
+                    <td>
+                        <span class="technologie">HTML</span>
+                        <span class="technologie">CSS</span>
+                        <span class="technologie">JavaScript</span>
+                    </td>
+                    
+                </tr>
+
+                <!-- PROGRAMMATION -->
+                <tr>
+                    <td>Programmation</td>
+                    <td>
+                        <span class="technologie">C</span>
+                        <span class="technologie">Java</span>
+                        <span class="technologie">Python</span>
+                    </td>
+                    
+                </tr>
+
+                <!-- BASES DE DONNEES -->
+                <tr>
+                    <td>Bases de données (SGBD)</td>
+                    <td>
+                        <span class="technologie">SQL</span>
+                        <span class="technologie">MongoDB</span>
+                    </td>
+                    
+                </tr>
+
+                <!-- BUSINESS INTELLIGENCE -->
+                <tr>
+                    <td>Business Intelligence</td>
+                    <td>
+                        <span class="technologie">Power BI</span>
+                    </td>
+                    
+                </tr>
+
+                
+
+            </tbody>
+
+        </table>
+
+    </main>
+
+    
+<img src="image/haut.png" alt="haut" class="haut" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">
+</body>
+</html>
