@@ -1,20 +1,24 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon portfolio</title>
+
+    <title>Mon Parcours - TOUIL Nourhen</title>
+
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="image/portfolio.png">
 </head>
 
 <body>
 
-
+    <!-- HEADER -->
     <header>
+
         <div class="logo">
-            <img src="image/profil.jpeg" alt="Logo de Nour">
+            <img src="image/profil.jpeg" alt="Photo de Nourhen">
             <div>
                 <h2>TOUIL Nourhen</h2>
             </div>
@@ -25,30 +29,34 @@
             <a href="parcours.html" class="active">Parcours</a>
             <a href="competance.html">Compétences</a>
             <a href="quiz.html">Quiz</a>
-            
-            
         </nav>
 
     </header>
 
-<img src="image/retour.png" alt="Retour" class="retour" onclick="window.location.href='index.html'">
-    <!-- MAIN -->
+    <img src="image/retour.png"
+         alt="Retour"
+         class="retour"
+         onclick="window.location.href='index.html'">
+
     <main class="parcours">
 
-        <!-- TITRE -->
+        <!-- PARCOURS ACADEMIQUE -->
         <section class="titre-parcours">
 
             <h1>Mon Parcours Académique</h1>
 
-        
-        </section>
+            <p>
+                Un parcours construit autour de l'informatique,
+                de la gestion et de la Business Intelligence.
+            </p>
 
+        </section>
 
         <!-- DIPLOMES -->
         <section class="diplomes">
 
             <!-- DIPLOME 1 -->
-            <div class="diplome">
+            <article class="diplome">
 
                 <div class="date">
                     En cours ...
@@ -63,11 +71,11 @@
                     </p>
 
                 </div>
-            </div>
 
+            </article>
 
             <!-- DIPLOME 2 -->
-            <div class="diplome">
+            <article class="diplome">
 
                 <div class="date">
                     2025 - 2026
@@ -77,11 +85,12 @@
 
                     <h2>Diplôme National en Informatique de Gestion</h2>
 
-                    <p>Business Intelligence</p>
+                    <p>Spécialité : Business Intelligence</p>
 
                     <p>
                         Institut Supérieur de Gestion Industrielle - Sfax
                     </p>
+
                     <p class="mention">
                         Mention : Bien
                     </p>
@@ -90,15 +99,13 @@
 
                 <div class="image-diplome">
                     <img src="image/licence.jpg"
-                         alt="Diplôme">
-
+                         alt="Diplôme National en Informatique de Gestion">
                 </div>
 
-            </div>
-
+            </article>
 
             <!-- DIPLOME 3 -->
-            <div class="diplome">
+            <article class="diplome">
 
                 <div class="date">
                     2022 - 2023
@@ -106,9 +113,9 @@
 
                 <div class="information">
 
-                    <h2>Baccalauréat - Economie et gestion</h2>
+                    <h2>Baccalauréat - Économie et Gestion</h2>
 
-                    <p>Lycée ibno rochd - Djerba</p>
+                    <p>Lycée Ibn Rochd - Djerba</p>
 
                     <p class="mention">
                         Mention : Assez Bien
@@ -119,15 +126,209 @@
                 <div class="image-diplome">
                     <img src="image/bac.jpeg"
                          alt="Diplôme du baccalauréat">
-
                 </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- MES CERTIFICATIONS -->
+        <section class="certifications">
+
+            <div class="cert-header">
+
+                <span class="cert-label">
+                    MY ACHIEVEMENTS
+                </span>
+
+                <h1>Mes Certifications</h1>
+
+                <p>
+                    Découvrez les formations que j'ai suivies
+                    pour développer mes compétences en informatique,
+                    programmation et analyse de données.
+                </p>
+
+                <div class="cert-stat">
+                    <strong>04</strong>
+                    <span>Certifications obtenues</span>
+                </div>
+
+            </div>
+
+
+            <div class="cert-grid">
+
+                <!-- SQL -->
+                <article class="cert-card">
+
+                    <div class="cert-top sql">
+                        <span class="cert-number">01</span>
+                        <span class="cert-symbol">SQL</span>
+                        <span class="cert-category">DATABASE</span>
+                    </div>
+
+                    <div class="cert-content">
+
+                        <span class="cert-provider">365 DATA SCIENCE</span>
+
+                        <h2>SQL</h2>
+
+                        <p>
+                            Formation consacrée au langage SQL
+                            et à la gestion des bases de données.
+                        </p>
+
+                        <div class="cert-info">
+                            <span>15 CPE Credits</span>
+                            <span>13 Nov. 2026</span>
+                        </div>
+
+                        <a class="cert-button"
+                           href="image/SQL.pdf"
+                           target="_blank" rel="noopener">
+                            Voir le certificat <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MACHINE LEARNING -->
+                <article class="cert-card">
+
+                    <div class="cert-top ml">
+                        <span class="cert-number">02</span>
+                        <span class="cert-symbol">ML</span>
+                        <span class="cert-category">MACHINE LEARNING</span>
+                    </div>
+
+                    <div class="cert-content">
+
+                        <span class="cert-provider">365 DATA SCIENCE</span>
+
+                        <h2>The Machine Learning Process A-Z</h2>
+
+                        <p>
+                            Formation consacrée au processus
+                            de Machine Learning.
+                        </p>
+
+                        <div class="cert-info">
+                            <span>7.5 CPE Credits</span>
+                            <span>17 Nov. 2026</span>
+                        </div>
+
+                        <a class="cert-button"
+                           href="image/The%20Machine%20Learning%20Process%20A-Z.pdf"
+                           target="_blank" rel="noopener">
+                            Voir le certificat <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- INTRODUCTION PYTHON -->
+                <article class="cert-card">
+
+                    <div class="cert-top python">
+                        <span class="cert-number">03</span>
+                        <span class="cert-symbol">Py</span>
+                        <span class="cert-category">PROGRAMMING</span>
+                    </div>
+
+                    <div class="cert-content">
+
+                        <span class="cert-provider">365 DATA SCIENCE</span>
+
+                        <h2>Introduction to Python</h2>
+
+                        <p>
+                            Apprentissage des bases de Python
+                            et des fondamentaux de la programmation.
+                        </p>
+
+                        <div class="cert-info">
+                            <span>5 CPE Credits</span>
+                            <span>13 Nov. 2026</span>
+                        </div>
+
+                        <a class="cert-button"
+                           href="image/Introduction%20to%20Python.pdf"
+                           target="_blank" rel="noopener">
+                            Voir le certificat <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PYTHON BOOTCAMP -->
+                <article class="cert-card">
+
+                    <div class="cert-top bootcamp">
+                        <span class="cert-number">04</span>
+                        <span class="cert-symbol">Py+</span>
+                        <span class="cert-category">PYTHON PROGRAMMING</span>
+                    </div>
+
+                    <div class="cert-content">
+
+                        <span class="cert-provider">365 DATA SCIENCE</span>
+
+                        <h2>Python Programmer Bootcamp</h2>
+
+                        <p>
+                            Formation permettant de renforcer
+                            les compétences en programmation Python.
+                        </p>
+
+                        <div class="cert-info">
+                            <span>16 CPE Credits</span>
+                            <span>19 Nov. 2026</span>
+                        </div>
+
+                        <a class="cert-button"
+                           href="image/Python%20Programmer%20Bootcamp.pdf"
+                           target="_blank" rel="noopener">
+                            Voir le certificat <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
 
             </div>
 
         </section>
 
     </main>
-<img src="image/haut.png" alt="haut" class="haut" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">
-</body>
 
+    <!-- RETOUR EN HAUT -->
+    <img src="image/haut.png"
+         alt="Retour en haut"
+         class="haut"
+         onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <a class="footer-brand" href="index.html">TOUIL Nourhen</a>
+            <p>Étudiante en Génie Informatique · Développement web & Business Intelligence</p>
+            <nav class="footer-nav" aria-label="Navigation de pied de page">
+                <a href="index.html">Accueil</a>
+                <a href="parcours.html">Parcours</a>
+                <a href="competance.html">Compétences</a>
+                <a href="quiz.html">Quiz</a>
+            </nav>
+            <p class="footer-copy">© 2026 TOUIL Nourhen.</p>
+        </div>
+    </footer>
+
+</body>
 </html>
